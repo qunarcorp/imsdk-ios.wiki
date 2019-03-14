@@ -75,7 +75,7 @@
 		
     	target 'YourApp' do
     	
-	        pod 'QIMUIKit', '~> 2.0'
+	        pod 'QIMUIKit-NORN', '~> 2.0'
 	    end
 	    
 		post_install do |installer_representation|
