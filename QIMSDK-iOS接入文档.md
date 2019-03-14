@@ -7,7 +7,7 @@
 1. 在Podfile中加入以下内容：
  
 		source 'https://github.com/qunarcorp/libqimkit-ios-cook.git'
-                source 'git@github.com:CocoaPods/Specs.git'
+        source 'git@github.com:CocoaPods/Specs.git'
 		
     	target 'YourApp' do
     	
@@ -73,7 +73,7 @@
 1. 在Podfile中加入以下内容：
  
 		source 'https://github.com/qunarcorp/libqimkit-ios-cook.git'
-                source 'git@github.com:CocoaPods/Specs.git'
+        source 'git@github.com:CocoaPods/Specs.git'
 		
     	target 'YourApp' do
     	
