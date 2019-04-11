@@ -17,8 +17,7 @@
 
         end
 
-2. 拷贝IMSDK-iOS根目录下的package.json文件到你项目根目录
-3. 在项目根目录执行 `pod install`
+2. 在项目根目录执行 `pod install`
 
 #### **不依赖React-Native的CocoaPods集成**
 
