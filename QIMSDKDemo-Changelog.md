@@ -1,5 +1,12 @@
 # Changelog
 
+## [V3.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V2.0) - 2019-04-11
+### Added
+- 新接口迁移
+
+### Changed
+- 消息已读未读优化
+
 ## [V2.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V2.0) - 2019-02-15
 ### Added
 - 新增驼圈功能
