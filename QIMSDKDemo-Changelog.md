@@ -1,6 +1,6 @@
 # Changelog
 
-## [V3.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V2.0) - 2019-04-11
+## [V3.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V3.0) - 2019-04-11
 ### Added
 - 新接口迁移
 
