@@ -206,21 +206,10 @@ QIMSDKHelper+UI.h UI接口说明
 	- (NSString *)getMyNickName;
 	
 	/**
-	 获取当前登录的公司
-	 */
-	- (NSString *)getCompany;
-	
-	/**
 	 获取当前登录的domain
 	 */
 	- (NSString *)getDomain;
-	
-	/**
-	 获取客户端Ip地址
-	 */
-	- (NSString *)getClientIp;
-	
-	
+		
 	- (long long)getCurrentServerTime;
 	
 	
@@ -477,14 +466,6 @@ QIMSDKHelper+UI.h UI接口说明
 	- (BOOL)isLogin;
 	
 	/**
-	 注册用户
-	
-	 @param userName 用户名
-	 @param pwd 密码
-	 */
-	- (void)registerWithUserName:(NSString *)userName WithPassWord:(NSString *)pwd;
-	
-	/**
 	 缓存用户登录
 	
 	 @param userName 用户名称
@@ -541,17 +522,6 @@ QIMSDKHelper+UI.h UI接口说明
 	 取消登录
 	 */
 	- (void)cancelLogin;
-	
-	
-	/**
-	 是否为自动登录
-	 */
-	- (BOOL)isAutoLogin;
-	
-	/**
-	 设置自动登录
-	 */
-	- (void)setAutoLogin:(BOOL)flag;
 	
 	/**
 	 QChat rsa登录
