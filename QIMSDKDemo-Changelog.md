@@ -1,5 +1,12 @@
 # Changelog
 
+## [V4.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V4.0) - 2019-08-08
+### Added
+- 底层QIMManager开源
+### Fixed
+- 修复加载视频消息慢
+- 修复地理位置消息展示
+
 ## [V3.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V3.0) - 2019-04-11
 ### Added
 - 新接口迁移
