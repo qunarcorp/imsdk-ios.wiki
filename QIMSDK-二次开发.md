@@ -30,3 +30,39 @@
 4. 在项目根目录执行`debug=1 pod install`
 5. 为了防止宿主项目git size变的过大，可以在.gitignore中过滤各个组件库
 6. 修改你需要修改的代码，然后提交到你fork的组件库仓库
+
+
+## 我怎么新增一种消息类型呢？？？
+所有的消息类型都在QIMCommonEnum.h文件中，可以在QIMMessageType枚举中添加新的消息类型，注意不能和枚举中的其他类型冲突。
+
+## 我怎么对新增的消息类型画cell呢？？？
+1. 新建类：继承`QIMMsgBaloonBaseCell`类
+2. 实现对应的父类方法
+   ```
+   + (CGFloat)getCellHeightWithMessage:(QIMMessageModel *)message chatType:(ChatType)chatType {
+      return 0;
+   }
+
+   - (void)refreshUI {
+     //在这里可以获取self.message
+     //然后解析message中的对应字段来画ui
+   }
+   ```
+3. 注册消息Cell类
+   打开QTalk.m类，文件最下面新增
+   //这里是根据消息类型枚举值，注册不同的消息cell类名
+     ```
+    [[QIMKit sharedInstance] registerMsgCellClassName:@"QIMMessageTypeNewCustomMessageCell"ForMessageType:QIMMessageTypeNewCustomMessageType];
+     ```
+     //设置一下自定义消息在消息列表展示的内容。例如：语音消息在会话内展示语音气泡，在消息列表页面展示的是"[语音]"
+
+    ```
+    [[QIMKit sharedInstance] setMsgShowText:@"我的自定义消息" ForMessageType:QIMMessageTypeNewCustomMessageType];
+    ```
+4. 我自定义的Cell不想要长按选择菜单
+   实现showMenuActionTypeList()方法
+   ```
+    - (NSArray *)showMenuActionTypeList {
+       return @[];
+    }
+   ```
