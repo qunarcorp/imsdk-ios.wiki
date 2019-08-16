@@ -50,6 +50,7 @@
    ```
 3. 注册消息Cell类
    打开QTalk.m类，文件最下面新增
+
    //这里是根据消息类型枚举值，注册不同的消息cell类名
      ```
     [[QIMKit sharedInstance] registerMsgCellClassName:@"QIMMessageTypeNewCustomMessageCell"ForMessageType:QIMMessageTypeNewCustomMessageType];
@@ -59,7 +60,8 @@
     ```
     [[QIMKit sharedInstance] setMsgShowText:@"我的自定义消息" ForMessageType:QIMMessageTypeNewCustomMessageType];
     ```
-4. 我自定义的Cell不想要长按选择菜单
+4. 我自定义的Cell不想要长按选择菜单，怎么搞？
+
    实现showMenuActionTypeList()方法
    ```
     - (NSArray *)showMenuActionTypeList {
