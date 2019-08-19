@@ -79,5 +79,19 @@
    ```
 
 ## 我怎么修改项目中的字体和图标呢？？？
-   我们项目中的字体使用的都是系统字体
-   一部分图标使用的png，一部分图标使用的ttf
+
+   1. 我们项目中的字体使用的都是系统字体
+
+   2. 图标一部分图标使用的png，一部分图标使用的iconFont
+    
+   * 新增png图标
+     1. 找到项目中QIMUIKit.bundle
+     2. 新增xxx@2x.png图标
+     3. 在代码中使用`[UIImage qim_imageNamedFromQIMUIKitBundle:@"night"]`获取UIImage对象
+   * 替换iconFont
+     1. 找到QTalk-QChat.ttf文件, 
+     2. 再Fonts目录下拷贝你的ttf文件（例：mycustom.ttf）。
+     3. 打开项目中的info.plist，新加`Fonts provided by application` key，Type为Array，添加一个item：`mycustom.ttf`
+     4. 打开类`QTalk.m`，修改`initConfiguration`方法， `[QIMIconFont setFontName:@"mycustom"];`  
+       
+  
