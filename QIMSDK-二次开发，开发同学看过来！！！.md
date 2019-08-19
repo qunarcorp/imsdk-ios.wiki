@@ -93,5 +93,6 @@
      2. 再Fonts目录下拷贝你的ttf文件（例：mycustom.ttf）。
      3. 打开项目中的info.plist，新加`Fonts provided by application` key，Type为Array，添加一个item：`mycustom.ttf`
      4. 打开类`QTalk.m`，修改`initConfiguration`方法， `[QIMIconFont setFontName:@"mycustom"];`  
+     5. 打开头文件`QIMUIFontConfig.h`, 修改里面的define宏定义。
        
   
