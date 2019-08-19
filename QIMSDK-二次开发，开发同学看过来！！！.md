@@ -87,7 +87,7 @@
    * 新增png图标
      1. 找到项目中QIMUIKit.bundle
      2. 新增xxx@2x.png图标
-     3. 在代码中使用`[UIImage qim_imageNamedFromQIMUIKitBundle:@"night"]`获取UIImage对象
+     3. 在代码中使用`[UIImage qim_imageNamedFromQIMUIKitBundle:@"xxx"]`获取UIImage对象
    * 替换iconFont
      1. 找到QTalk-QChat.ttf文件, 
      2. 再Fonts目录下拷贝你的ttf文件（例：mycustom.ttf）。
