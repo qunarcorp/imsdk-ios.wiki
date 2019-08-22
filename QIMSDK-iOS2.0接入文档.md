@@ -14,31 +14,6 @@
 	        pod 'QIMUIKit', '~> 2.0'
 	     
 	        project 'qunarChatIphone/qunarChatIphone.project'
-	    
-		    pod 'yoga', :path => './node_modules/react-native/ReactCommon/yoga'
-		    pod 'Folly', :podspec => './node_modules/react-native/third-party-podspecs/Folly.podspec'
-		    
-		    pod 'React',
-		    :path => './node_modules/react-native',
-		    :subspecs => [
-		    'Core',
-		    'RCTImage',
-		    'RCTNetwork',
-		    'RCTText',
-		    'RCTWebSocket',
-		    'RCTLinkingIOS',
-		    'RCTSettings',
-		    'RCTVibration',
-		    'RCTAnimation',
-		    'ART',
-		    'RCTGeolocation',
-		    'RCTActionSheet',
-		    'DevSupport',
-		    'CxxBridge',
-		    ]
-		    pod 'react-native-image-picker', :path => './node_modules/react-native-image-picker'
-		    pod 'RNSVG', :path => './node_modules/react-native-svg'
-		    pod 'RNVectorIcons', :path => './node_modules/react-native-vector-icons'
 	    end
 	    
 		post_install do |installer_representation|
@@ -65,8 +40,7 @@
 		    end
 		end
 
-2. 拷贝IMSDK-iOS根目录下的package.json文件到你项目根目录
-3. 在项目根目录执行 `npm install && pod install`
+2. 在项目根目录执行 `pod install`
 
 #### **不依赖React-Native的CocoaPods集成**
 
