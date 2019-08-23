@@ -31,6 +31,15 @@
 5. 为了防止宿主项目git size变的过大，可以在.gitignore中过滤各个组件库
 6. 修改你需要修改的代码，然后提交到你fork的组件库仓库
 
+## **注意事项**：
+
+1. 引入QIMCommon库的公共头文件
+
+   #import "QIMKitPublicHeader.h"
+
+   QIMCommon库为了保险起见，最好都调用[QIMKit sharedInstance], QIMManager类中的方法可能会有改动。
+
+
 
 ## 我怎么新加一种消息类型呢？？？都需要改哪些内容
 
