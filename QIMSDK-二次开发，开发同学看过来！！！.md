@@ -37,7 +37,7 @@
 
    #import "QIMKitPublicHeader.h"
 
-   QIMCommon库为了保险起见，最好都调用[QIMKit sharedInstance], QIMManager类中的方法可能会有改动。
+   QIMCommon库为了保险起见，最好都调用`[QIMKit sharedInstance]`, **QIMManager**类中的方法不能直接调用，随时可能会有改动。
 
 
 
