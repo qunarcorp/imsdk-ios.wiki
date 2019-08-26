@@ -1000,13 +1000,6 @@ QIMSDKHelper+UI.h UI接口说明
 	- (NSString *) getFilePathForFileName:(NSString *)fileName forCacheType:(QIMFileCacheType)type careExist:(BOOL) careExist;
 	
 	/**
-	 *  临时文件URL调明星接口换取持久化URL
-	 *
-	 *  @param tempUrl 临时URL
-	 */
-	- (void )getPermUrlWithTempUrl:(NSString *)tempUrl PermHttpUrl:(void(^)(NSString *))callBackPermUrl;
-	
-	/**
 	 文件是否存在
 	 
 	 @param url 文件url
