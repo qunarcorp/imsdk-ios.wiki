@@ -1694,18 +1694,7 @@ QIMKit+QIMGroup.h
 	 @param msgId 消息Id
 	 */
 	- (void)sendFileJson:(NSString *)fileJson ToUserId:(NSString *)userId WithMsgId:(NSString *)msgId;
-	
-	/**
-	 发送语音消息
-	 
-	 @param voiceUrl 语音文件地址
-	 @param voiceName 语音文件名
-	 @param seconds 语音时长
-	 @param userId 接收方Id
-	 */
-	- (Message *)sendVoiceUrl:(NSString *)voiceUrl withVoiceName:(NSString *)voiceName withSeconds:(int)seconds ToUserId:(NSString *)userId;
-	
-	
+		
 	/**
 	 发送消息
 	 
