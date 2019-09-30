@@ -56,9 +56,9 @@
 
  例如发送视频文件消息：
  
-    `QIMMessageModel *msg = [[QIMKit sharedInstance] createMessageWithMsg:@"jsonVideo" extenddInfo:@"jsonVideo" userId:self.chatId userType:self.chatType msgType:QIMMessageType_SmallVideo];` //此处改成自己定义的消息枚举值
+    QIMMessageModel *msg = [[QIMKit sharedInstance] createMessageWithMsg:@"jsonVideo" extenddInfo:@"jsonVideo" userId:self.chatId userType:self.chatType msgType:QIMMessageType_SmallVideo]; //此处改成自己定义的消息枚举值
 
-    `[[QIMKit sharedInstance] sendMessage:msg ToUserId:self.chatId];`
+    [[QIMKit sharedInstance] sendMessage:msg ToUserId:self.chatId];
 
 ## 我怎么对新增的消息类型画cell呢？？？
 1. 新建Cell类：QIMMessageTypeNewCustomMessageCell，继承自`QIMMsgBaloonBaseCell`类 （可参照项目中已有的QIMVideoMsgCell.m）
