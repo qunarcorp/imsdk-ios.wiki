@@ -52,7 +52,7 @@
 服务器零改动！！！
 
 ## 如何发送自定义消息？
- 1. 只需在QIMChatVc.m/QIMGroupChatVC.m中定义一个方法,创建一个QIMMessageModel对象，然后调用发送消息api
+ 1. 只需在QIMChatVc.m/QIMGroupChatVC.m中定义一个方法,先创建一个QIMMessageModel对象，然后调用发送消息API
 
  例如发送视频文件消息：
  
@@ -71,8 +71,17 @@
    }
    
    - (void)refreshUI {
-     //在这里可以获取self.message
-     //然后解析message中的对应字段来画ui
+     /*
+     1. 在这里可以获取self.message
+     2. 解析self.message中的字段来画ui
+       说明：
+      self.message.message == 发送消息时候 MsgModel中的WithMsg:参数
+      self.message.extenddInfo == 发送消息时候 MsgModel中的extenddInfo:参数
+
+     特别主意：
+     我们当前在新版本客户端新增了一种msgType=111111，名叫小程序卡片消息。老版本客户端肯定不认识这种消息类型。那么新版本客户端在发送消息的时候，塞给MsgModel的message属性为"[你收到了一个小程序，请在手机上查看]"，ExtendInfo才是真正的消息内容。 这样老版本客户端遇到这种不认识的消息，会默认展示self.message.message中的内容。
+     结论：messageModel.message属性用作给老版本客户端的提示，messageModel.extendInfo用作新版本展示时候真正解析的。（各个客户端都是这个逻辑）
+     */
    }
    ```
 3. 注册消息Cell类
