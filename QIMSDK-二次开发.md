@@ -61,13 +61,15 @@
     `[[QIMKit sharedInstance] sendMessage:msg ToUserId:self.chatId];`
 
 ## 我怎么对新增的消息类型画cell呢？？？
-1. 新建类：继承`QIMMsgBaloonBaseCell`类
+1. 新建Cell类：QIMMessageTypeNewCustomMessageCell，继承自`QIMMsgBaloonBaseCell`类 （可参照项目中已有的QIMVideoMsgCell.m）
+
 2. 实现对应的父类方法
    ```
+   //根据业务需要计算cell的高度
    + (CGFloat)getCellHeightWithMessage:(QIMMessageModel *)message chatType:(ChatType)chatType {
       return 0;
    }
-
+   
    - (void)refreshUI {
      //在这里可以获取self.message
      //然后解析message中的对应字段来画ui
@@ -76,7 +78,7 @@
 3. 注册消息Cell类
    打开QTalk.m类，文件最下面新增
 
-   //这里是根据消息类型枚举值，注册不同的消息cell类名
+   //根据消息类型枚举值，注册不同的消息cell类名，运行时动态根据类名动态查找，可减少硬编码
      ```
     [[QIMKit sharedInstance] registerMsgCellClassName:@"QIMMessageTypeNewCustomMessageCell"ForMessageType:QIMMessageTypeNewCustomMessageType];
      ```
@@ -113,5 +115,6 @@
        
 ## 我怎么修改群名片/个人名片页面UI
 
-     1. 下载qimrn工程
-     2. 依照qimrn工程的README进行调试以及打包
+1. 下载qimrn工程 [https://github.com/qunarcorp/qimrn](https://github.com/qunarcorp/qimrn)
+
+2. 依照qimrn工程的README进行调试以及打包
