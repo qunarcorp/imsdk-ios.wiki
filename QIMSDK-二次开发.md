@@ -39,11 +39,9 @@
 
    QIMCommon库为了保险起见，最好都调用`[QIMKit sharedInstance]`, **QIMManager**类中的方法不能直接调用，随时可能会有改动。
 
-
-
 ## 我怎么新加一种消息类型呢？？？都需要改哪些内容
 
-新加消息消息类型只需要新加一个枚举值！！！
+新加消息消息类型只需要新加一个枚举值！！！(**各客户端需保持一致**)
 
 (iOS项目中`QIMCommonEnum.h`头文件中`QIMMessageType`枚举，切记不能和枚举中的其他值冲突。)
 
@@ -52,6 +50,15 @@
 服务器零改动！！！
 
 服务器零改动！！！
+
+## 如何发送自定义消息？
+ 1. 只需在QIMChatVc.m/QIMGroupChatVC.m中定义一个方法,创建一个QIMMessageModel对象，然后调用发送消息api
+
+ 例如发送视频文件消息：
+ 
+    `QIMMessageModel *msg = [[QIMKit sharedInstance] createMessageWithMsg:@"jsonVideo" extenddInfo:@"jsonVideo" userId:self.chatId userType:self.chatType msgType:QIMMessageType_SmallVideo];` //此处改成自己定义的消息枚举值
+
+    `[[QIMKit sharedInstance] sendMessage:msg ToUserId:self.chatId];`
 
 ## 我怎么对新增的消息类型画cell呢？？？
 1. 新建类：继承`QIMMsgBaloonBaseCell`类
@@ -104,4 +111,7 @@
      4. 打开类`QTalk.m`，修改`initConfiguration`方法， `[QIMIconFont setFontName:@"mycustom"];`  
      5. 打开头文件`QIMUIFontConfig.h`, 修改里面的define宏定义。
        
-  
+## 我怎么修改群名片/个人名片页面UI
+
+     1. 下载qimrn工程
+     2. 依照qimrn工程的README进行调试以及打包
