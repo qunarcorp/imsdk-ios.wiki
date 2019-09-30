@@ -21,7 +21,7 @@
 ### Changed
 - 修复通知消息气泡展示错乱
 
-## [V1.0](https://github.com/qunarcorp/imsdk-ios/tree/IMSDKDemo2.0) - 2019-01-01
+## [V1.0](https://github.com/qunarcorp/imsdk-ios/tree/IMSDKDemo1.0) - 2019-01-01
 ### Added
 - 支持单聊
 - 支持群聊
