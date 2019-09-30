@@ -1,27 +1,27 @@
 # Changelog
 
-## [V4.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V4.0) - 2019-08-08
+## [V4.0](https://github.com/qunarcorp/imsdk-ios/tree/IMSDKDemo4.0) - 2019-08-08
 ### Added
 - 底层QIMManager开源
 ### Fixed
 - 修复加载视频消息慢
 - 修复地理位置消息展示
 
-## [V3.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V3.0) - 2019-04-11
+## [V3.0](https://github.com/qunarcorp/imsdk-ios/tree/IMSDKDemo3.0) - 2019-04-11
 ### Added
 - 新接口迁移
 
 ### Changed
 - 消息已读未读优化
 
-## [V2.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V2.0) - 2019-02-15
+## [V2.0](https://github.com/qunarcorp/imsdk-ios/tree/IMSDKDemo2.0) - 2019-02-15
 ### Added
 - 新增驼圈功能
 
 ### Changed
 - 修复通知消息气泡展示错乱
 
-## [V1.0](https://github.com/qunarcorp/imsdk-ios/releases/tag/V1.0) - 2019-01-01
+## [V1.0](https://github.com/qunarcorp/imsdk-ios/tree/IMSDKDemo2.0) - 2019-01-01
 ### Added
 - 支持单聊
 - 支持群聊
