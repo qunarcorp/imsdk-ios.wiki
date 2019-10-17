@@ -400,33 +400,6 @@ QIMSDKHelper+UI.h UI接口说明
 	- (BOOL)sendPushTokenWithMyToken:(NSString *)myToken WithDeleteFlag:(BOOL)deleteFlag;
 	
 	- (void)checkClearCache;
-	
-	/**
-	 获取用户在线状态
-	 
-	 @param sid 用户
-	 @return 返回状态值
-	 */
-	- (NSString *)userOnlineStatus:(NSString *)sid;
-	
-	/**
-	 判断用户是否在线
-	 
-	 @param userId user di
-	 @return 返回是否在线
-	 */
-	- (BOOL)isUserOnline:(NSString *)userId;
-	
-	- (UserPrecenseStatus)getUserPrecenseStatus:(NSString *)jid;
-	
-	/**
-	 获取用户 precense status
-	 
-	 @param jid 用户id
-	 @param status status指针
-	 @return 返回status
-	 */
-	- (UserPrecenseStatus)getUserPrecenseStatus:(NSString *)jid status:(NSString **)status;
 
 **QIMKit+QIMLogin.h -> 登录**
 
