@@ -13,7 +13,7 @@
 		
     	target 'YourApp' do
     	
-	      pod 'QIMUIKit', '~> 3.0'
+	      pod 'QIMUIKit', '~> 4.0'
 
         end
  
@@ -36,7 +36,7 @@
 		
         target 'YourApp' do
     	
-           pod 'QIMUIKit/QIMUIKit-NORN', '~> 3.0'
+           pod 'QIMUIKit/QIMUIKit-NORN', '~> 4.0'
 
 	 end
 
