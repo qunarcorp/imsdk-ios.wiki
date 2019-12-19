@@ -9,6 +9,7 @@
    git clone https://github.com/qunarcorp/libqimkitvendor-ios.git
    git clone https://github.com/qunarcorp/libqimopenssl-ios.git
    git clone https://github.com/qunarcorp/libqimuikit-ios.git
+   git clone https://github.com/qunarcorp/QIMReactNativeLibrary.git
    ```
 3. 修改Podfile文件
    ```
@@ -21,6 +22,7 @@
       pod 'QIMKitVendor', path: './libqimkitvendor-ios'
       pod 'QIMDataBase', path: './libqimdatabase-ios'
       pod 'QIMCommonCategories', path: './libqimcommoncategories-ios'
+      pod 'QIMReactNativeLibrary', path: './QIMReactNativeLibrary'
 
     else
       puts '线上release方式'
