@@ -26,7 +26,7 @@
 
     else
       puts '线上release方式'
-      pod 'QIMUIKit', '~> 2.0'
+      pod 'QIMUIKit', '~> 4.0'
     end
    ```
 4. 在项目根目录执行`debug=1 pod install`
